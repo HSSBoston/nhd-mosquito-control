@@ -1,7 +1,11 @@
+## Summary 
 
 Throughout history, mosquitoes have shaped societies worldwide by transmitting deadly diseases such as yellow fever and malaria, with some estimates suggesting that they have killed nearly half of all people who have ever lived. Following the discovery of mosquito-borne disease transmission around 1900, humanity transformed disease prevention through innovations in mosquito control, beginning with the scientifically targeted elimination of mosquito breeding sites and expanding to large-scale chemical interventions using DDT.
 
 The history of mosquito control reveals a recurring cycle of innovation, success, and setbacks. Despite their significant impact on disease prevention, successful interventions exposed previously unrecognized limitations or generated new biological, ecological, and societal challenges. These setbacks undermined the long-term effectiveness of interventions, influenced subsequent innovations, and prompted changes in control strategies.
 
 This recurring cycle demonstrates that no single innovation offers a permanent solution and highlights the importance of integrated mosquito management. Its legacy underscores the need to anticipate unintended consequences and adapt control strategies when developing and implementing emerging AI-assisted and genetic approaches to mosquito control.
+
+## Interviewees 
+
 

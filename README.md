@@ -12,7 +12,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
 - Gordon M. Patterson
     - Professor of History, Florida Tech
     - Research: History of organized mosquito control in the U.S.
-    - Interviewed December 26, 2026 (56 minutes)
+    - Interviewed December 16, 2026 (56 minutes)
 - Timothy C. Winegard
     - Associate professor of history, Colorado Mesa University
     - Research: Impact of mosquito-borne diseases on human civilization

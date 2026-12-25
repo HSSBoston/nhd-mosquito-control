@@ -1,3 +1,5 @@
+## The Human-Mosquito Battle: Cycle of Innovations, Successes, and Setbacks
+
 ## Summary 
 
 Throughout history, mosquitoes have shaped societies worldwide by transmitting deadly diseases such as yellow fever and malaria, with some estimates suggesting that they have killed nearly half of all people who have ever lived. Following the discovery of mosquito-borne disease transmission around 1900, humanity transformed disease prevention through innovations in mosquito control, beginning with the scientifically targeted elimination of mosquito breeding sites and expanding to large-scale chemical interventions using DDT.

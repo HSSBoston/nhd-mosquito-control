@@ -16,7 +16,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
 - Innovations
     - The Birth of Targeted Mosquito Control
     - The DDT Revolution
-
+- Analysis
+    - 
 
 ## Interviewees 
 - Gordon M. Patterson

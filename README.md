@@ -12,6 +12,9 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
 - Historical Context
     - Mosquitoes and Human History
     - Disease Prevention Before Vector Discovery
+    - Uncovering Mosquito-borne Disease Transmission
+- Innovations
+    - The Birth of Targeted Mosquito Control
 
 
 ## Interviewees 

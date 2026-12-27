@@ -19,6 +19,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
 - Analysis
     - A Recurring Cycle of Innovation, Success, and Setbacks
     - Historical Legacy
+    - Historical Implications
 
 ## Interviewees 
 - Gordon M. Patterson

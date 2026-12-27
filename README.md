@@ -16,6 +16,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
 - Innovations
     - The Birth of Targeted Mosquito Control
     - The DDT Revolution
+        - Discovery (1939)
+        - Wartime Application (1944)
 - Analysis
     - A Recurring Cycle of Innovation, Success, and Setbacks
     - Historical Legacy

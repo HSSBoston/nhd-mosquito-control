@@ -17,7 +17,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - The Birth of Targeted Mosquito Control
     - The DDT Revolution
 - Analysis
-    - 
+    - Recurring Cycle
+    - A Recurring Cycle of Innovation, Success, and Setbacks
 
 ## Interviewees 
 - Gordon M. Patterson

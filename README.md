@@ -18,6 +18,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - The DDT Revolution
         - Insecticidal Discovery (1939)
         - Wartime Application (1944)
+        - From Wartime Weapon to "Miracle Insecticide"
         - Success: Eliminating Malaria in the U.S.
         - 
 - Analysis

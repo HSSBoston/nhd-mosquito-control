@@ -20,7 +20,12 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Wartime Application (1944)
         - From Wartime Weapon to "Miracle Insecticide"
         - Success: Eliminating Malaria in the U.S.
-        - 
+        - Success: Advancing Global Malaria Eradication
+        - Setbacks
+            - Two Warm-Climate Asian Islands, Diverging Paths
+            - Insecticide Resistance
+            - Environmental Consequences
+            - From Enthusiasm to Regulation
 - Analysis
     - A Recurring Cycle of Innovation, Success, and Setbacks
     - Historical Legacy

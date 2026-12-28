@@ -9,6 +9,7 @@ The history of mosquito control reveals a recurring cycle of innovation, success
 This recurring cycle demonstrates that no single innovation offers a permanent solution and highlights the importance of integrated mosquito management. Its legacy underscores the need to anticipate unintended consequences and adapt control strategies when developing and implementing emerging AI-assisted and genetic approaches to mosquito control.
 
 ## Table of Contents
+- Thesis
 - Historical Context
     - Mosquitoes and Human History
     - Disease Prevention Before Vector Discovery

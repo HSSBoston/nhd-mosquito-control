@@ -19,7 +19,9 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Success: Eliminating Yellow Fever in Havana
         - Success: Making the Panama Canal Possible
         - Setbacks
-            - 
+            - Resurgence and Persistence
+            - Financial and Administrative Barriers
+            - Ecological Limitations
     - The DDT Revolution
         - Insecticidal Discovery (1939)
         - Wartime Application (1944)

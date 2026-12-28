@@ -1,6 +1,6 @@
 ## The Human-Mosquito Battle: Cycle of Innovations, Successes, and Setbacks
 
-## Summary 
+### Summary 
 
 Throughout history, mosquitoes have shaped societies worldwide by transmitting deadly diseases such as yellow fever and malaria, with some estimates suggesting that they have killed nearly half of all people who have ever lived. Following the discovery of mosquito-borne disease transmission around 1900, humanity transformed disease prevention through innovations in mosquito control, beginning with the scientifically targeted elimination of mosquito breeding sites and expanding to large-scale chemical interventions using DDT.
 
@@ -8,7 +8,7 @@ The history of mosquito control reveals a recurring cycle of innovation, success
 
 This recurring cycle demonstrates that no single innovation offers a permanent solution and highlights the importance of integrated mosquito management. Its legacy underscores the need to anticipate unintended consequences and adapt control strategies when developing and implementing emerging AI-assisted and genetic approaches to mosquito control.
 
-## Table of Contents
+### Table of Contents
 - Thesis
 - Historical Context
     - Mosquitoes and Human History
@@ -39,7 +39,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - Historical Legacy
     - Historical Implications
 
-## Interviewees 
+### Interviewees 
 - Gordon M. Patterson
     - Professor of History, Florida Tech
     - Research: History of organized mosquito control in the U.S.

@@ -15,6 +15,11 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - Uncovering Mosquito-borne Disease Transmission
 - Innovations
     - The Birth of Targeted Mosquito Control
+        - Methods
+        - Success: Eliminating Yellow Fever in Havana
+        - Success: Making the Panama Canal Possible
+        - Setbacks
+            - 
     - The DDT Revolution
         - Insecticidal Discovery (1939)
         - Wartime Application (1944)

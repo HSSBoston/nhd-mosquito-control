@@ -17,7 +17,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Carlos Finlay (1881)
         - Ronald Ross (1897)
         - Giovanni Battista Grassi and Colleagues (1898–1899)
-        - 
+        - Walter Reed and the Yellow Fever Commission (1900)
 - Innovations
     - The Birth of Targeted Mosquito Control
         - Methods

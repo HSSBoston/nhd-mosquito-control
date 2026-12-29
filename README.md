@@ -16,6 +16,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - Uncovering Mosquito-borne Disease Transmission
         - Carlos Finlay (1881)
         - Ronald Ross (1897)
+        - Giovanni Battista Grassi and Colleagues (1898–1899)
+        - 
 - Innovations
     - The Birth of Targeted Mosquito Control
         - Methods

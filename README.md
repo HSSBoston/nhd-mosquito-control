@@ -14,6 +14,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - Mosquitoes and Human History
     - Disease Prevention Before Vector Discovery
     - Uncovering Mosquito-borne Disease Transmission
+        - Carlos Finlay (1881)
+        - 
 - Innovations
     - The Birth of Targeted Mosquito Control
         - Methods

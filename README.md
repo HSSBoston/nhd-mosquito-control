@@ -40,6 +40,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
             - From Enthusiasm to Regulation
 - Analysis
     - A Recurring Cycle of Innovation, Success, and Setbacks
+        - Previously Unrecognized Limitations
+        - Unintended Consequences
     - Historical Legacy
     - Historical Implications
 

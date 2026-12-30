@@ -43,7 +43,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Previously Unrecognized Limitations
         - Unintended Consequences
             - Sri Lanka after the 1960s Resurgence
-            - 
+            - International Restrictions on DDT
     - Historical Legacy
     - Historical Implications
 

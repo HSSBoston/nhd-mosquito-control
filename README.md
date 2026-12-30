@@ -42,6 +42,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - A Recurring Cycle of Innovation, Success, and Setbacks
         - Previously Unrecognized Limitations
         - Unintended Consequences
+            - Sri Lanka after the 1960s Resurgence
+            - 
     - Historical Legacy
     - Historical Implications
 

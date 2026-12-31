@@ -53,6 +53,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - Historical Legacy
         - No Silver Bullet
         - Moderation is Key
+        - The Rise of Integrated Mosquito Management (IMM)
     - Historical Implications
 
 ## Interviewees 

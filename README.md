@@ -24,6 +24,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Success: Eliminating Yellow Fever in Havana
             - Philadelphia Yellow Fever Epidemic, 1793
             - New Orleans Yellow Fever Epidemic, 1897
+            - French Panama Canal Failure, 1881–1889
             - 
         - Success: Making the Panama Canal Possible
         - Setbacks

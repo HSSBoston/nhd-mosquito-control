@@ -55,6 +55,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Moderation is Key
         - The Rise of Integrated Mosquito Management (IMM)
     - Historical Implications
+        - 
 
 ## Interviewees 
 - Gordon M. Patterson

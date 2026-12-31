@@ -23,6 +23,8 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Methods
         - Success: Eliminating Yellow Fever in Havana
             - Philadelphia Yellow Fever Epidemic, 1793
+            - New Orleans Yellow Fever Epidemic, 1897
+            - 
         - Success: Making the Panama Canal Possible
         - Setbacks
             - Resurgence and Persistence

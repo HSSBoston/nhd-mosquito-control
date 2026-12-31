@@ -18,7 +18,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
         - Spanish-American War, 1898
     - Disease Prevention Before Vector Discovery
         - Yellow Fever and Urban Filth
-        - 
+        - Malaria and Marshes
     - Uncovering Mosquito-borne Disease Transmission
         - Carlos Finlay (1881)
         - Ronald Ross (1897)

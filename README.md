@@ -12,6 +12,10 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
 - Thesis
 - Historical Context
     - Mosquitoes and Human History
+        - Philadelphia Yellow Fever Epidemic, 1793
+        - New Orleans Yellow Fever Epidemic, 1897
+        - French Panama Canal Failure, 1881–1889
+        - Spanish-American War, 1898
     - Disease Prevention Before Vector Discovery
     - Uncovering Mosquito-borne Disease Transmission
         - Carlos Finlay (1881)
@@ -22,10 +26,6 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
     - The Birth of Targeted Mosquito Control
         - Methods
         - Success: Eliminating Yellow Fever in Havana
-            - Philadelphia Yellow Fever Epidemic, 1793
-            - New Orleans Yellow Fever Epidemic, 1897
-            - French Panama Canal Failure, 1881–1889
-            - Spanish-American War, 1898
         - Success: Making the Panama Canal Possible
         - Setbacks
             - Resurgence and Persistence

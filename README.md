@@ -52,6 +52,7 @@ This recurring cycle demonstrates that no single innovation offers a permanent s
             - Nonchemical Alternatives to DDT
     - Historical Legacy
         - No Silver Bullet
+        - Moderation is Key
     - Historical Implications
 
 ## Interviewees 
